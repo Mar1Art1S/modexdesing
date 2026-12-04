@@ -1,15 +1,15 @@
 <!-- ============================================================ -->
-<!-- SECTION 1: FULL-SCREEN HERO WITH ZAS.PNG & CAD DRAWING FRAME -->
+<!-- SECTION 1: FULL-SCREEN HERO WITH TABLE2.JPG & CAD FRAME      -->
 <!-- ============================================================ -->
 <section id="hero" class="relative min-h-[650px] lg:min-h-[calc(100vh-5.5rem)] py-10 sm:py-14 lg:py-16 flex flex-col justify-center overflow-hidden bg-[#e5e9ee]">
     
-    <!-- FULL-BLEED HERO BACKGROUND: ZAS.PNG SPREAD ACROSS ENTIRE SCREEN -->
+    <!-- FULL-BLEED HERO BACKGROUND: TABLE2.JPG SPREAD ACROSS ENTIRE SCREEN -->
     <div class="absolute inset-0 w-full h-full pointer-events-none select-none z-0 overflow-hidden">
-        <!-- Full-screen original cover image (zas.png with jpg fallback) -->
-        <img src="{{ asset('images/zas.png') }}" 
-             onerror="if (!this.dataset.tried) { this.dataset.tried = '1'; this.src = '{{ asset('images/zas.jpg') }}'; }"
-             alt="Modex Substation Engineering Cover" 
-             class="w-full h-full object-cover object-right lg:object-[82%_center]" />
+        <!-- Full-screen hero cover image (table2.jpg with png and root fallbacks) -->
+        <img src="{{ asset('images/table2.jpg') }}" 
+             onerror="if (!this.dataset.tried) { this.dataset.tried = '1'; this.src = '{{ asset('images/table2.png') }}'; } else if (this.dataset.tried === '1') { this.dataset.tried = '2'; this.src = '/images/table2.jpg'; }"
+             alt="Modex 3D-Printed Substation Prototypes Exhibition Cover" 
+             class="w-full h-full object-cover object-center lg:object-[70%_center]" />
 
         <!-- Technical Blueprint Grid Overlay -->
         <div class="absolute inset-0 bg-blueprint-grid opacity-25 mix-blend-multiply pointer-events-none"></div>
